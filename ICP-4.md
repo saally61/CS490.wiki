@@ -4,4 +4,4 @@ This ICP was over Node Red. First I created an inject node (timestamp) to start 
 ![](https://github.com/saally61/CS490/blob/master/Lesson%204/ICP4.PNG)
 
 
-https://github.com/saally61/CS490/blob/master/Lesson%204/twitter.PNG
+![](https://github.com/saally61/CS490/blob/master/Lesson%204/twitter.PNG)
