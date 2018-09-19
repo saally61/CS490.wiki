@@ -32,6 +32,11 @@ Once all systems were functioning accurately, visualization of data was necessar
 4. It was difficult getting the working system to work on adafruit dashboard visualizations as we could not send the data to Adafruit. First we tried to do it on ThinkSpeak, which we learned in class, to make sure that we could visualize the data. Upon further research we found that to use Adafruit we had to have a different type of Ardunio board than the one we were provided. After consulting with the professor, we were told we could use any visualization tool we wanted except for ThinkSpeak. 
 5. Finding another visualization tool (besides ThinkSpeak and Adafruit) and figuring out how to work with it took a lot longer than expected, since we had already invested so much time in getting our project to work with ThinkSpeak and Adafruit. 
 
+## Team member Roles 
+* Oscar: Worked on the ThinkSpeak/Adafruit/Other visualization with the Wifi module
+* Saally: Helped wire LED lights and LCD Monitor and adjusted functions to display each sensors readings, warnings for dangerous values and red/green lights for dangerous/safe values.
+* Doreen: Helped write most of the sensors, the on/off switch, the wifi module, and assisted with the documentation of the project. 
+
 ## Sources: 
 * https://www.almanac.com/content/uv-index-scale 
 * http://www.heart.org/en/health-topics/high-blood-pressure/the-facts-about-high-blood-pressure/all-about-heart-rate-pulse 
