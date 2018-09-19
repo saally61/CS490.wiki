@@ -14,7 +14,7 @@ Next we added the red and green LEDS and programmed them to blink red for danger
 * For the barometer's altitude and pressure readings, we said any reading over 500 would the user of dangerous conditions.
 * For light, any value greater than 800 is dangerous. 
 * For dust, any value greater than 50 is dangerous. 
-* For the heart beat monitor, any BPM reading of above 100 or below 50 would be considered dangerous.
+* For the heart beat monitor, any BPM reading of above 100 or below 60 would be considered dangerous (heart.org).
 
 A button was added to turn the circuit on and off. 
 
@@ -32,3 +32,4 @@ Once all systems were functioning accurately, visualization of data was necessar
 
 ### Sources: 
 * https://www.almanac.com/content/uv-index-scale 
+* http://www.heart.org/en/health-topics/high-blood-pressure/the-facts-about-high-blood-pressure/all-about-heart-rate-pulse 
