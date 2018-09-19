@@ -33,7 +33,7 @@ Once all systems were functioning accurately, visualization of data was necessar
 5. Finding another visualization tool (besides ThinkSpeak and Adafruit) and figuring out how to work with it took a lot longer than expected, since we had already invested so much time in getting our project to work with ThinkSpeak and Adafruit. 
 
 ## Team member Roles 
-* Oscar: Worked on the ThinkSpeak/Adafruit/Other visualization with the Wifi module
+* Oscar: Worked on the ThinkSpeak/Adafruit/Other visualization with the Wifi module, researched our wifi issues with adafruit, set up functions in the code to read in values from all sensors and display them on the LCD monitor.  
 * Saally: Helped wire LED lights and LCD Monitor and adjusted functions to display each sensors readings, warnings for dangerous values and red/green lights for dangerous/safe values.
 * Doreen: Helped write most of the sensors, the on/off switch, the wifi module, and assisted with the documentation of the project. 
 
