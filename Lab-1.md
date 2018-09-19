@@ -35,3 +35,4 @@ Once all systems were functioning accurately, visualization of data was necessar
 * http://www.heart.org/en/health-topics/high-blood-pressure/the-facts-about-high-blood-pressure/all-about-heart-rate-pulse 
 * https://sciencing.com/high-low-reading-barometric-pressure-5814364.html
 * https://www.sparkfun.com/tutorials/253
+* http://arduinodev.woofex.net/2012/12/01/standalone-sharp-dust-sensor/
