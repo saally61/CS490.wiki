@@ -1,8 +1,8 @@
-### Lab 1 Report - Smart IOT Monitoring Station using Adafruit Visualization
+# Lab 1 Report - Smart IOT Monitoring Station using Adafruit Visualization
 
 This lab comprised of putting together 3 of our previous In class projects together and getting them to function together as a complete system. The systems are: LED Lights, switches, pulse beat monitoring, and the weather station.
  
-### Steps taken:
+## Steps taken:
 
 First all sensors for the weather station were wired and assembled individually and confirmed to be working. The sensors include: light, dust, UV, temperature, barometer and pulse beat monitor.
 
@@ -16,6 +16,8 @@ Next we added the red and green LEDS and programmed them to blink red for danger
 * For **dust**, any value greater than 50 is dangerous. 
 * For the **heart beat monitor**, any BPM reading of above 100 or below 60 would be considered dangerous (heart.org).
 
+### Danger and safety limits were adjusted in our demo video for purposes of showing that the "Danger" warnings and LED functionality was working correctly. 
+
 A button was added to turn the circuit on and off. 
 
 All readings were being displayed to the LCD in an ordered fashion continuously. Displaying all relevant information pertaining the specific sensor and its readings, and displaying a danger warning if the reading was considered to be dangerous.
@@ -23,14 +25,14 @@ All readings were being displayed to the LCD in an ordered fashion continuously.
 Once all systems were functioning accurately, visualization of data was necessary. Per the assignment, Adafruit Dashboard was recommended.
 
 
-### Problems encountered.
+## Problems encountered.
 1. Integrating so many things at once on our Aurdunio took some time to understand and coordinate where everything was and which pin everything was connected to. 
 2. Some of the sensors seemed to not always give accurate readings, for example the Heart beat monitor many times gave readings in the 900BPM range even when it was not the case. 
 3. It was difficult to test the part of the project where the red LED would turn on if there was a dangerous reading, since it was not always possible to reproduce the "dangerous" environment. We had to change the dangerous/safe values on the functions to be able to test that they work. 
 4. It was difficult getting the working system to work on adafruit dashboard visualizations as we could not send the data to Adafruit. First we tried to do it on ThinkSpeak, which we learned in class, to make sure that we could visualize the data. Upon further research we found that to use Adafruit we had to have a different type of Ardunio board than the one we were provided. After consulting with the professor, we were told we could use any visualization tool we wanted except for ThinkSpeak. 
 5. Finding another visualization tool (besides ThinkSpeak and Adafruit) and figuring out how to work with it took a lot longer than expected, since we had already invested so much time in getting our project to work with ThinkSpeak and Adafruit. 
 
-### Sources: 
+## Sources: 
 * https://www.almanac.com/content/uv-index-scale 
 * http://www.heart.org/en/health-topics/high-blood-pressure/the-facts-about-high-blood-pressure/all-about-heart-rate-pulse 
 * https://sciencing.com/high-low-reading-barometric-pressure-5814364.html
