@@ -30,6 +30,8 @@ Here is an image of the dashboard:
 ![](https://github.com/saally61/CS490/blob/master/Lab%201/Capture.PNG)
 
 
+[Youtube Video ](https://www.youtube.com/watch?v=psxepSuCpyU)
+
 ## Problems encountered.
 1. Integrating so many things at once on our Aurdunio took some time to understand and coordinate where everything was and which pin everything was connected to. 
 2. Some of the sensors seemed to not always give accurate readings, for example the Heart beat monitor many times gave readings in the 900BPM range even when it was not the case. 
