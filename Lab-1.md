@@ -24,6 +24,11 @@ All readings were being displayed to the LCD in an ordered fashion continuously.
 
 Once all systems were functioning accurately, visualization of data was necessary. Per the assignment, Adafruit Dashboard was recommended.
 
+Since we were told to use adafruit we decided to just send the data to thinkspeak. Since we knew how to do that but in order to visualize it we decided to create a node.js server to take the data from thinkspeak and then send it to the adafruit dashboard. 
+
+Here is an image of the dashboard:
+![](https://github.com/saally61/CS490/blob/master/Lab%201/Capture.PNG)
+
 
 ## Problems encountered.
 1. Integrating so many things at once on our Aurdunio took some time to understand and coordinate where everything was and which pin everything was connected to. 
@@ -33,7 +38,7 @@ Once all systems were functioning accurately, visualization of data was necessar
 5. Finding another visualization tool (besides ThinkSpeak and Adafruit) and figuring out how to work with it took a lot longer than expected, since we had already invested so much time in getting our project to work with ThinkSpeak and Adafruit. 
 
 ## Team member Roles 
-* Oscar: Worked on the ThinkSpeak/Adafruit/Other visualization with the Wifi module, researched our wifi issues with adafruit, set up functions in the code to read in values from all sensors and display them on the LCD monitor.  
+* Oscar: Worked on the ThinkSpeak/Adafruit visualization with the Wifi module, researched our wifi issues with adafruit, set up functions in the code to read in values from all sensors and display them on the LCD monitor.  
 * Saally: Helped wire LED lights and LCD Monitor and adjusted functions to display each sensors readings, warnings for dangerous values and red/green lights for dangerous/safe values.
 * Doreen: Helped write most of the sensors, the on/off switch, the wifi module, and assisted with the documentation of the project. 
 
