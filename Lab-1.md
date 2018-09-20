@@ -1,5 +1,7 @@
 # Lab 1 Report - Smart IOT Monitoring Station using Adafruit Visualization
 
+[Source Code](https://github.com/saally61/CS490/tree/master/Lab%201)
+
 This lab comprised of putting together 3 of our previous In class projects together and getting them to function together as a complete system. The systems are: LED Lights, switches, pulse beat monitoring, and the weather station.
  
 ## Steps taken:
