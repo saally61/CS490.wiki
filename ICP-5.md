@@ -16,3 +16,16 @@ Today's ICP consisted of learning about different types of nodes that are availa
 
 
 ![](https://github.com/saally61/CS490/blob/master/Lesson%205/numUsingRBE.PNG)
+
+
+### HTTP Input & Output
+
+![](https://github.com/saally61/CS490/blob/master/Lesson%205/http.PNG)
+
+
+### Install Python
+![](https://github.com/saally61/CS490/blob/master/Lesson%205/installpython.PNG)
+
+### Node red Issues 
+https://github.com/saally61/CS490/blob/master/Lesson%205/nodeREDIssues.PNG
+
