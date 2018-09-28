@@ -34,10 +34,11 @@ We also installed the Arduino node for our node-RED, using **npm install node-re
 
 # Traffic Simulator on Arduino using Node-RED
 First, we had to write up all the led's that were necessary for our ICP, the green, yellow, and red lights and connect those to the corresponding nodes in Node-RED. We had to verify that each of them worked for each individual light. 
+
+### Using Node-RED Dashboard
 Next, we tried to implement the LED lights with the node-RED dashboard, we created 3 buttons on the nodeRED dashboard so each one will turn on/off each of the lights, this was simply to verify that the lights worked with the dashboard. 
 
-
-
+### Traffic Simulator
 Last, we had to implement the traffic simulator aspect of the assignment, getting the lights to be green, yellow, and then red, like a traffic light. 
  
 
