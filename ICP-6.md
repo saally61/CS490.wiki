@@ -37,10 +37,14 @@ First, we had to write up all the led's that were necessary for our ICP, the gre
 
 ### Using Node-RED Dashboard
 Next, we tried to implement the LED lights with the node-RED dashboard, we created 3 buttons on the nodeRED dashboard so each one will turn on/off each of the lights, this was simply to verify that the lights worked with the dashboard. 
+https://www.youtube.com/watch?v=6TcnCZ8gy9I
 
 ### Traffic Simulator
 Last, we had to implement the traffic simulator aspect of the assignment, getting the lights to be green, yellow, and then red, like a traffic light. 
+https://www.youtube.com/watch?v=JBxVeAML2m0
  
+### Challenges 
+One of the main challenge we face throughout this ICP was that we could not figure out how to get the lights to blink green, yellow, then red. We were able to turn on each light individually but when we put it into a loop it just appeared not to be looping, the green light would blink a few times and then the red light.
 
 # Sources
 https://www.rapidtables.com/convert/temperature/celsius-to-fahrenheit.html
