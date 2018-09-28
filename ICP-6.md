@@ -16,6 +16,7 @@ After verifying that the node installation works, we were able to edit the files
 1. 0C = 32F
 2. 10C = 50F
 3. 32C = 89.6F
+
 ![](https://github.com/saally61/CS490/blob/master/Lesson%206/CtoF.PNG)
 
 ### Issues encountered Creating a Node 
