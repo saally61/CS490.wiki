@@ -26,7 +26,9 @@ After installing the lower-case node we worked on slowly making changes until we
 # Arduino Installation 
 First we went to the Ardunio IDE following the instructions in the Lecture slides to install the default Firma sketch onto the Arduino. 
 We also installed the Arduino node for our node-RED, using **npm install node-red-node-arduino**.
-Next, we had to write up all the led's that were necessary for our ICP, the green, yellow, and red lights. 
+Next, we had to write up all the led's that were necessary for our ICP, the green, yellow, and red lights and connect those to the corresponding nodes in Node-RED. 
 
 
+
+# Sources
 https://www.rapidtables.com/convert/temperature/celsius-to-fahrenheit.html
