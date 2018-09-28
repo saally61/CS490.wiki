@@ -1,5 +1,8 @@
 Today's In Class Project was over Node-RED Programming on Arduino. During the lecture we went over an introduction to JavaScript, Creating our own node in Node-RED and creating flows using Arduino Nodes. 
 
+# [Source Code](https://github.com/saally61/CS490/tree/master/Lesson%206)
+
+
 # Introduction to JavaScript
 First we reviewed some of the basic principles in JavaScript, a dynamic and weakly typed scripting language to program behavior. We discussed different key words used in JavaScript, such as break, continue, debugger, do...while, for, function, if..else, return, switch, try...catch, and var. We also discussed operators and JavaScript Function and Object creation syntax. 
 
