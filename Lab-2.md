@@ -21,7 +21,11 @@ For this lab assignment we were assigned to connect all possible sensors that we
 5. Send data to social media
 
 iv. Workflow
+
 v. Circuit Diagram
+
 vi. Parameters
+
 vii. Evaluation & Discussion
+
 viii. Conclusion
