@@ -1,27 +1,41 @@
-# INTERFACING RASPBERRY PI WITH NODE-RED
-
+INTERFACING RASPBERRY PI WITH NODE-RED
 Initially started by going over the process of installing Raspbian on Pi and the several ways of interacting with the Raspberry Pi using Node-RED. We discussed the GPIO (General-Purpose I/O) Pins which are the physical interface between the Raspberry Pi and the outside world. The GPIO pins are used to connect the Raspberry Pi to electronic circuits which allow it to control and monitor the outside world as desired.
-
-### How to control GPIO pins with Node RED
+How to control GPIO pins with Node RED
 Next we discussed the 40 pins and what function they serve. The first activity was wiring up an LED. We used GPIO Pin 17 on the Raspberry Pi. It was key to ensure all relevant nodes were already downloaded from the Node-Red palette for easy set up.
-* The rpi-gpio node was set up and configured to GPIO 17
-* The positive leg of the LED which is the longer one was inserted on the left side of the breadboard.
-* A 330R resistor was used for this set up.
-* Inject node was configured to turn LED on by passing payload value of 1.
-* Inject node was configured to turn LED off by passing a payload value of 0.
-
-
-***FLOW DIAGRAM HERE***
+The rpi-gpio node was set up and configured to GPIO 17
+A 330R resistor was used for this set up.
+Inject node was configured to turn LED on by passing payload value of 1.
+Inject node was configured to turn LED off by passing a payload value of 0.
 
 
 General-Purpose I/O, physical interface between the Raspberry Pi
-### Change the flow of an LED using Node-RED and Raspberry Pi 
+Change the flow of an LED using A Button on Node-RED and Raspberry Pi
+The next activity we discussed comprised of adding a button to the flow above to control the LED. A press on the button turned the LED on and releasing the button turned the LED of
 
 
-### Traffic Simulation using Raspberry Pi
 
 
-### Connect DHT22 Temperature/Humidity sensor for visualization on Raspberry PI.
 
-How to use Node RED inputs, outputs and a switch (equivalent to a selection statement)
-Using Node RED to simulate a NOT gate acting upon input from a button. 
+
+
+ 
+Traffic Simulation using Raspberry Pi
+The first part of the in class exercise we needed to implement a traffic light simulation with the raspberry Pi. We had to use the diagram below to wire 3 LED lights, red, yellow, and green, to our breadboard and then to our Raspberry Pi. This activity was not too difficult since we did a similar assignment for our ICP 6, so we used the source code from that ICP as reference for this assignment. Essentially we had to use the same thing and just replace arduino nodes with raspberry Pi nodes in Node RED. 
+
+
+LINK TO VIDEO: *INSERT TRAFFIC LIGHT VIDEO HERE* 
+Sensor Tag Visualization on Raspberry Pi
+During ICP 5, we encountered several problems trying to set up sensor tag on node-RED using windows. Note, Sensor Tag is not supported on Windows. This made the activity impossible to complete. The solution to this problem was to  implement the visualization on Raspberry Pi.
+
+To recap, sensor tag is an IOT demo kit that combines sensor data with cloud connectivity.
+
+
+*Flow Diagram Here*
+ 
+Challanges
+Our main problem was trying to get the sensor tag sensor to connect to our raspberry pi through bluetooth and working with the bluetooth sensor tag nodes in Node RED. At one point we installed the wrong bluetooth sensor tag node that does not allow us to connect and we could not uninstall it to get the correct one to show up. 
+Connect DHT22 Temperature/Humidity sensor for visualization on Raspberry PI.
+How to use Node RED inputs, outputs and a switch (equivalent to a selection statement) Using Node RED to simulate a NOT gate acting upon input from a button.
+ 
+ 
+SOURCES
