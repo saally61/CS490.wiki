@@ -34,7 +34,5 @@ To recap, sensor tag is an IOT demo kit that combines sensor data with cloud con
 Our main problem was trying to get the sensor tag sensor to connect to our raspberry pi through bluetooth and working with the bluetooth sensor tag nodes in Node RED. At one point we installed the wrong bluetooth sensor tag node that does not allow us to connect and we could not uninstall it to get the correct one to show up. 
 
 ![Node RED Dashboard for Sensor Tag](https://github.com/ocampossoto/CS490Iot/blob/master/Lesson6/IMG_20180923_175734.jpg)
+![](https://github.com/ocampossoto/CS490Iot/blob/master/Lesson6/IMG_20180923_175749.jpg)
 
-
-## Connect DHT22 Temperature/Humidity sensor for visualization on Raspberry PI.
-How to use Node RED inputs, outputs and a switch (equivalent to a selection statement) Using Node RED to simulate a NOT gate acting upon input from a button.
