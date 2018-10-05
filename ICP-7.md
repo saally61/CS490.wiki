@@ -22,9 +22,12 @@ The next activity we discussed comprised of adding a button to the flow above to
  
 ## Traffic Simulation using Raspberry Pi
 The first part of the in class exercise we needed to implement a traffic light simulation with the raspberry Pi. We had to use the diagram below to wire 3 LED lights, red, yellow, and green, to our breadboard and then to our Raspberry Pi. This activity was not too difficult since we did a similar assignment for our ICP 6, so we used the source code from that ICP as reference for this assignment. Essentially we had to use the same thing and just replace arduino nodes with raspberry Pi nodes in Node RED. 
+[Video](https://www.youtube.com/watch?v=gmBkINDicNw&feature=share)
+
 ![](https://github.com/saally61/CS490/blob/master/Lesson%207/traffic%20simulation.PNG)
 
-**LINK TO VIDEO: *INSERT TRAFFIC LIGHT VIDEO HERE*** 
+
+
 ## Sensor Tag Visualization on Raspberry Pi
 During ICP 5, we encountered several problems trying to set up sensor tag on node-RED using windows. Note, Sensor Tag is not supported on Windows. This made the activity impossible to complete. The solution to this problem was to  implement the visualization on Raspberry Pi.
 
