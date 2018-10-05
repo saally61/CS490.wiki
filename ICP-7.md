@@ -11,7 +11,7 @@ Next we discussed the 40 pins and what function they serve. The first activity w
 * Inject node was configured to turn LED off by passing a payload value of 0.
 
 
-*FLO DIAGRAM*
+***FLOW DIAGRAM HERE***
 
 
 General-Purpose I/O, physical interface between the Raspberry Pi
