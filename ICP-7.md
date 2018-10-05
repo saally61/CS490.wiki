@@ -28,10 +28,9 @@ The first part of the in class exercise we needed to implement a traffic light s
 ## Sensor Tag Visualization on Raspberry Pi
 During ICP 5, we encountered several problems trying to set up sensor tag on node-RED using windows. Note, Sensor Tag is not supported on Windows. This made the activity impossible to complete. The solution to this problem was to  implement the visualization on Raspberry Pi.
 
-To recap, sensor tag is an IOT demo kit that combines sensor data with cloud connectivity.
- 
 ## Challanges
 Our main problem was trying to get the sensor tag sensor to connect to our raspberry pi through bluetooth and working with the bluetooth sensor tag nodes in Node RED. At one point we installed the wrong bluetooth sensor tag node that does not allow us to connect and we could not uninstall it to get the correct one to show up. 
+The solution for these challenges are described [here](https://github.com/ocampossoto/CS490Iot/wiki/Lesson-6), since we had worked on this part of the assignment previously.
 
 ![Node RED Dashboard for Sensor Tag](https://github.com/ocampossoto/CS490Iot/blob/master/Lesson6/IMG_20180923_175734.jpg)
 ![](https://github.com/ocampossoto/CS490Iot/blob/master/Lesson6/IMG_20180923_175749.jpg)
