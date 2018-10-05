@@ -21,11 +21,15 @@ For this lab assignment we were assigned to connect all possible sensors that we
 5. Send data to social media
 
 iv. Workflow
+Connect several sensors to the arduino to see what works. 
 
 v. Circuit Diagram
 
 vi. Parameters
 
 vii. Evaluation & Discussion
-
+We originally wanted to attempt to do the assignment on the raspberry Pi, because we had a lot of issues with using sensor tag on our windows computers and we wanted to 
+We attempted to connect the temperature and humidity sensor to the raspberry Pi
 viii. Conclusion
+
+
