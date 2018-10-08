@@ -15,7 +15,7 @@ For this lab assignment we were assigned to connect multiple sensors that we hav
 
 ## Approaches/Methods
 1. We originally wanted to attempt to do the assignment on the raspberry Pi, because we had a lot of issues with using sensor tag on our windows computers and we wanted to also get more experience with it. However because we were less experienced with the Raspberry Pi and we decided not to use sensor tag for this assignment, we found it was easier to do it with the arduino.
-2. Wire up all the sensors to the Arduino
+2. Decide what sensors to use and wire up the sensors all the sensors to the Arduino
 3. Connect Ardunio to NodeRED
 4. Get sensor data to display on NodeRED Dashboard
 5. Format data to display from sensor 
@@ -23,6 +23,7 @@ For this lab assignment we were assigned to connect multiple sensors that we hav
 
 ## Workflow
 Connect several sensors to the arduino to see what works. We decided to use the light sensor and the pulse sensor. 
+When we tried to use other sensors they only gave values of 1 or 0, which indicated if they were plugged into power or not. We picked the sensors that used analog and gave values other than 1 or 0 because it gave us more data. 
 
 ### Challenges 
 Some of the issues we faced were that all the readings from the heart beat monitor were giving us just numbers that did not seem to be in beats per minute so we had to work on converting those numbers so they can be meaningful values. The reason we had this issue was because we were not given the templates for the code for this so we had to research it on our own to get it to display.
