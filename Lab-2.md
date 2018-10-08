@@ -5,7 +5,7 @@ An End to End system for visualizing sensor data on NodeRED platform.
 For this lab assignment we were assigned to connect multiple sensors that we have discussed in lecture to our arduino and to NodeRED. We had to visualize all the data on to the dashboard and post data to some social media app (twitter or gmail). The hardware used for this project is the Temperature/Humidity sensor, pressure sensor, dust sensor, and the light sensor. 
 
 ## Objectives
-1. Connect all sensors to the Arduino: 
+1. Connect multiple sensors to the Arduino, find what works best:
 * Temperature & humidity sensor
 * Pressure sensor (barometer)
 * Dust sensor
