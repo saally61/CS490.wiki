@@ -32,8 +32,11 @@ After connecting all sensors and getting data from all of them we took the data 
 * when working with the Dust, UV, DHT22 (temperature and humidity) sensors we found that they only gave true values (1), so we didn't know what to do with that type of data.
 * Some of the issues we faced were that all the readings from the heart beat monitor were giving us just numbers that did not seem to be in beats per minute so we had to work on converting those numbers so they can be meaningful values. The reason we had this issue was because we were not given the templates for the code for this so we had to research it on our own to get it to display.
 
+## Node RED Flow
+[Souce Code ](https://github.com/saally61/CS490/blob/master/Lab%202/Source.txt)
+![](https://github.com/saally61/CS490/blob/master/Lab%202/Flow.png)
 
-## Circuit Diagram
+## Circuit Diagram 
 ### Light Sensor 
 
 ### Pulse Sensor
