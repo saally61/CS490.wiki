@@ -15,11 +15,10 @@ For this lab assignment we were assigned to connect multiple sensors that we hav
 
 ## Approaches/Methods
 1. We originally wanted to attempt to do the assignment on the raspberry Pi, because we had a lot of issues with using sensor tag on our windows computers and we wanted to also get more experience with it. However because we were less experienced with the Raspberry Pi and we decided not to use sensor tag for this assignment, we found it was easier to do it with the arduino.
-2. Decide what sensors to use and wire up the sensors all the sensors to the Arduino
+2. Decide what sensors to use and wire up the sensors to the Arduino individually, testing as we go to make sure that each sensor works individually before integrating them all at once. This was how we were able to decide which sensors to use.
 3. Connect Ardunio to NodeRED
-4. Get sensor data to display on NodeRED Dashboard
-5. Format data to display from sensor 
-6. Send data to various places such as social media (email and twitter), web page notifications, and voice.
+4. Get sensor data and format it to display on NodeRED Dashboard.
+5. Took the data, set a topic to the data, extracted the relevant data, join the data, reformat data adding beginning sting and ending strings that would be displayed and spoken on social media, and then send to various place such as social media (email and twitter), web page notifications, and voice.
 
 ## Workflow
 Connect several sensors to the arduino to see what works. We decided to use the light sensor and the pulse sensor. 
