@@ -2,7 +2,7 @@
 An End to End system for visualizing sensor data on NodeRED platform. 
 
 ## Introduction
-For this lab assignment we were assigned to connect all possible sensors that we have discussed in lecture to our arduino and to NodeRED. We had to visualize all the data on to the dashboard and post data to some social media app (twitter or gmail). The hardware used for this project is the Temperature/Humidity sensor, pressure sensor, dust sensor, and the light sensor. 
+For this lab assignment we were assigned to connect multiple sensors that we have discussed in lecture to our arduino and to NodeRED. We had to visualize all the data on to the dashboard and post data to some social media app (twitter or gmail). The hardware used for this project is the Temperature/Humidity sensor, pressure sensor, dust sensor, and the light sensor. 
 
 ## Objectives
 1. Connect all sensors to the Arduino: 
@@ -19,10 +19,14 @@ For this lab assignment we were assigned to connect all possible sensors that we
 3. Connect Ardunio to NodeRED
 4. Get sensor data to display on NodeRED Dashboard
 5. Format data to display from sensor 
-6. Send data to social media
+6. Send data to various places such as social media (email and twitter), web page notifications, and voice.
 
 ## Workflow
-Connect several sensors to the arduino to see what works. The sensors that worked best for us were the light sensor and the pulse sensor. 
+Connect several sensors to the arduino to see what works. We decided to use the light sensor and the pulse sensor. 
+
+### Challenges 
+Some of the issues we faced were that all the readings from the heart beat monitor were giving us just numbers that did not seem to be in beats per minute so we had to work on converting those numbers so they can be meaningful values. The reason we had this issue was because we were not given the templates for the code for this so we had to research it on our own to get it to display.
+
 
 ## Circuit Diagram
 ### Light Sensor 
@@ -32,12 +36,8 @@ Connect several sensors to the arduino to see what works. The sensors that worke
 ### Video
 LINK
 
-## Evaluation & Discussion
-Some of the issues we faced were that all the readings from the heart beat monitor were giving us just numbers that did not seem to be in beats per minute so we had to work on converting those numbers so they can be meaningful values. 
-
-
 
 
 ## Conclusion
-This assignment overall was a great way to take and combine all of what we have learned so far in the course. The course started off with learning to connect several sensors to the arduino and how to work with it in general. We have also learned how to use node RED and do several things such as post a message on social media. For this assignment we got to combine both of these aspects and have the sensors connected to the arduino send data to node RED and from there send the message to social media, by combining several different aspects that we have learned so far in class, we were able to get a deeper understanding of it by using it in our lab.
+This assignment overall was a great way to take and combine all of what we have learned so far in the course. The course started off with learning to connect several sensors to the arduino and how to work with it in general. We have also learned how to use node RED and do several things such as post a message on social media. For this assignment we got to combine both of these aspects and have the sensors connected to the arduino send data to node RED and from there send the message to social media, we also got to take it a bit further and use the voice feature on node RED to have the readings from the sensors announced verbally. By combining several different aspects that we have learned so far in class, we were able to get a deeper understanding of it by using it in our lab.
 
