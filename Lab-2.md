@@ -31,7 +31,7 @@ Some of the issues we faced were that all the readings from the heart beat monit
 
 ## Circuit Diagram
 ### Light Sensor 
-![](https://github.com/saally61/CS490/blob/master/Lab%202/light%20sensor.jpg)
+
 ### Pulse Sensor
 ![](https://github.com/saally61/CS490/blob/master/Lab%202/arduino-pulse-sensor.png)
 ### Video
