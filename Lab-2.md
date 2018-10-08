@@ -14,22 +14,23 @@ For this lab assignment we were assigned to connect all possible sensors that we
 3. Send data to social media app (twitter/gmail)
 
 ## Approaches/Methods
-1. Wire up all the sensors to the Arduino
-2. Connect Ardunio to NodeRED
-3. Get sensor data to display on NodeRED Dashboard
-4. Format data to display from sensor 
-5. Send data to social media
+1. We originally wanted to attempt to do the assignment on the raspberry Pi, because we had a lot of issues with using sensor tag on our windows computers and we wanted to also get more experience with it. However because we were less experienced with the Raspberry Pi and we decided not to use sensor tag for this assignment, we found it was easier to do it with the arduino.
+2. Wire up all the sensors to the Arduino
+3. Connect Ardunio to NodeRED
+4. Get sensor data to display on NodeRED Dashboard
+5. Format data to display from sensor 
+6. Send data to social media
 
 iv. Workflow
-Connect several sensors to the arduino to see what works. 
+Connect several sensors to the arduino to see what works. The sensors that worked best for us were the light sensor and the pulse sensor. 
 
 v. Circuit Diagram
-
+Light Sensor 
+Pulse Sensor
 vi. Parameters
 
 vii. Evaluation & Discussion
-We originally wanted to attempt to do the assignment on the raspberry Pi, because we had a lot of issues with using sensor tag on our windows computers and we wanted to 
-We attempted to connect the temperature and humidity sensor to the raspberry Pi
-viii. Conclusion
 
+viii. Conclusion
+This assignment overall was a great way to take and combine all of what we have learned so far in the course. The course started off with learning to connect several sensors to the arduino and how to work with it in general. We have also learned how to use node RED and do several things such as post a message on social media. For this assignment we got to combine both of these aspects and have the sensors connected to the arduino send data to node RED and from there send the message to social media, by combining several different aspects that we have learned so far in class, we were able to get a deeper understanding of it by using it in our lab.
 
