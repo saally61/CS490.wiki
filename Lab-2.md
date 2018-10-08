@@ -43,8 +43,10 @@ After connecting all sensors and getting data from all of them we took the data 
 ## Circuit Diagram 
 ### Pulse Sensor
 ![](https://github.com/saally61/CS490/blob/master/Lab%202/arduino-pulse-sensor.png)
+### Light Sensor
+![](https://github.com/saally61/CS490/blob/master/Lab%202/43498513_411219342746784_6932062947862642688_n.jpg)
 ### Pulse and Light sensor 
-
+![](https://github.com/saally61/CS490/blob/master/Lab%202/43364710_330803427727384_443733064422522880_n.jpg)
 ### Video
 LINK
 
