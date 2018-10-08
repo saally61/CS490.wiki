@@ -14,18 +14,23 @@ For this lab assignment we were assigned to connect multiple sensors that we hav
 3. Send data to social media app (twitter/gmail)
 
 ## Approaches/Methods
-1. We originally wanted to attempt to do the assignment on the raspberry Pi, because we had a lot of issues with using sensor tag on our windows computers and we wanted to also get more experience with it. However because we were less experienced with the Raspberry Pi and we decided not to use sensor tag for this assignment, we found it was easier to do it with the arduino.
-2. Decide what sensors to use and wire up the sensors to the Arduino individually, testing as we go to make sure that each sensor works individually before integrating them all at once. This was how we were able to decide which sensors to use.
+1. Decide if we should work with the Raspberry Pi or the Arduino. We originally wanted to attempt to do the assignment on the raspberry Pi, because we had a lot of issues with using sensor tag on our windows computers and we wanted to also get more experience with it. However because we were less experienced with the Raspberry Pi and we decided not to use sensor tag for this assignment, we found it was easier to do it with the arduino.
+2. Decide what sensors to use by connecting them individually one by one to see which would work best. 
 3. Connect Ardunio to NodeRED
-4. Get sensor data and format it to display on NodeRED Dashboard.
-5. Took the data, set a topic to the data, extracted the relevant data, join the data, reformat data adding beginning sting and ending strings that would be displayed and spoken on social media, and then send to various place such as social media (email and twitter), web page notifications, and voice.
+4. Get sensor data and format it to display on NodeRED Dashboard
+5. Get sensor data and format it to display on social media first trying to do what we already knew, twitter and email, and then working on new platforms such as the voice announcement.
 
 ## Workflow
-Connect several sensors to the arduino to see what works. We decided to use the light sensor and the pulse sensor. 
-When we tried to use other sensors they only gave values of 1 or 0, which indicated if they were plugged into power or not. We picked the sensors that used analog and gave values other than 1 or 0 because it gave us more data. 
+First we had to decide what sensors to use. To do this we wired up each of the sensors to the Arduino individually, testing as we go to make sure that each sensor works individually before integrating them all at once. This was how we were able to decide which sensors to use. We decided to use the light sensor and the pulse sensor. When we tried to use other sensors they only gave values of 1 or 0, which indicated if they were plugged into power or not and we did not know what to do with these values. We picked the sensors that used analog and gave values other than 1 or 0 because it gave us more data to work with. 
+
+After connecting all sensors and getting data from all of them we took the data and formatted it to display on the NodeRED Dashboard. We also took the data in node RED and set a topic to the data, extracted the relevant data, joined the data, reformatted the data by adding beginning and ending strings that would be displayed and spoken on social media, and then sent the formatted data to various places such as social media (email and twitter), web page notifications, and voice announcement.
+
+
+
 
 ### Challenges 
-Some of the issues we faced were that all the readings from the heart beat monitor were giving us just numbers that did not seem to be in beats per minute so we had to work on converting those numbers so they can be meaningful values. The reason we had this issue was because we were not given the templates for the code for this so we had to research it on our own to get it to display.
+* when working with the Dust, UV, DHT22 (temperature and humidity) sensors we found that they only gave true values (1), so we didn't know what to do with that type of data.
+* Some of the issues we faced were that all the readings from the heart beat monitor were giving us just numbers that did not seem to be in beats per minute so we had to work on converting those numbers so they can be meaningful values. The reason we had this issue was because we were not given the templates for the code for this so we had to research it on our own to get it to display.
 
 
 ## Circuit Diagram
