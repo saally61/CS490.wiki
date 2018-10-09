@@ -47,7 +47,7 @@ After connecting all sensors and getting data from all of them we took the data 
 ### Pulse and Light sensor 
 ![](https://github.com/saally61/CS490/blob/master/Lab%202/43364710_330803427727384_443733064422522880_n.jpg)
 ### Video
-LINK
+[Video](https://www.youtube.com/watch?v=PgEWGaI-3sQ)
 
 
 
