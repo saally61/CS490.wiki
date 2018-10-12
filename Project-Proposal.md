@@ -5,9 +5,9 @@ Our project will consist of creating our own home security system that can be in
 ## Goals 
 * Set up motion sensor, light, and camera at the front door. 
 * Get lights to turn on/off on command
-* When motion sensor senses that someone has arrived it will create an even that will turn on the lights and take a picture.
-* Data will be sent to a visualization platform (like an application) with the picture and the time stamp. 
-* Stretch Goal: Create an application that can notify the user when someone has arrived.
+* When motion sensor senses that someone has arrived it will create an event that will turn on the lights and take a picture.
+* _**Stretch Goal**_: Data will be sent to a visualization platform (like an application) with the picture and the time stamp. 
+* Create an application that can notify the user when someone has arrived.
 
 
 ## What we will use 
