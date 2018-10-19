@@ -26,7 +26,12 @@ The way the voting system will work is by getting the finger print data from the
 ### Challenges faced
 We had trouble getting our sensor to work from the start. First we were not sure if it was an issue with the wiring or with the code. We consulted with the professor and he told us the wiring that he used when he did the assignment so we verified that we had the correct wiring. After doing that we looked at the code to see what was the issue. The professor looked at it and wasn't sure so he sent us the libraries that he was using, and after downloading those libraries the finger print sensor finally worked.
 
-
+# INSERT VIDEO
 
 # References 
 [https://circuitdigest.com/microcontroller-projects/fingerprint-based-biometric-voting-machine-arduino](https://circuitdigest.com/microcontroller-projects/fingerprint-based-biometric-voting-machine-arduino)
+
+
+# ICP Part 2
+The second part of the assignment was to connect the arduino and the raspberry Pi together and have them communicate with each other. We were able to get the arduino to send the message "Hello from arduino" and have that message displayed on the monitor connected to the raspberry Pi. 
+# INSERT SCREEN SHOT
