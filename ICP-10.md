@@ -13,9 +13,8 @@ Also we had the 2 buttons to be clicked and send a message of 1 or 2 when they a
 ![](https://github.com/saally61/CS490/blob/master/Lesson%2010/android.PNG)
 
 # Challenges
-
-
-![](https://github.com/saally61/CS490/blob/master/Lesson%2010/notify.PNG)
+One challenge faced was that we had a lot of down time when our bluetooth sensor was disconnected because there were other groups in the class that were trying to connect but it was difficult to tell which one they needed to connect to. After they got connected we were able to connect ours and then continue. 
+Another challenge faced in this ICP was mostly related to having unclear instructions for when we needed to have a notification when the light is on or off. We were unclear what the notifications had to look like. We didn't have any resources for this, there were not screen shots or examples provided. Most of the ICP was spent trying to figure this out. In the end we just created a simple push notification but were not able to create a notification to come up in the task bar of the application. 
 
 ![](https://github.com/saally61/CS490/blob/master/Lesson%2010/44965546_1183150755166363_8684866589150937088_n%20(1).jpg)
 
