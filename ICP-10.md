@@ -11,9 +11,9 @@ Next we went to the Block Editor to edit the functionality of the application. W
 Basically we had the Bluetooth button bring up a screen to allow us to connect to the Bluetooth on our arduino.
 Also we had the 2 buttons to be clicked and send a message of 1 or 2 when they are clicked, this will be used to turn on the LED Light on the arduino.
 ![](https://github.com/saally61/CS490/blob/master/Lesson%2010/android.PNG)
-![](https://github.com/saally61/CS490/blob/master/Lesson%2010/notify.PNG)
 
 # Challenges
 
 
+![](https://github.com/saally61/CS490/blob/master/Lesson%2010/notify.PNG)
 
