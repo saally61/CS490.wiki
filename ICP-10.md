@@ -17,3 +17,8 @@ Also we had the 2 buttons to be clicked and send a message of 1 or 2 when they a
 
 ![](https://github.com/saally61/CS490/blob/master/Lesson%2010/notify.PNG)
 
+![](https://github.com/saally61/CS490/blob/master/Lesson%2010/44965546_1183150755166363_8684866589150937088_n%20(1).jpg)
+
+![](https://github.com/saally61/CS490/blob/master/Lesson%2010/44834569_2324979317529950_7314949562790051840_n%20(1).jpg)
+
+
