@@ -21,3 +21,7 @@ Another challenge faced in this ICP was mostly related to having unclear instruc
 ![](https://github.com/saally61/CS490/blob/master/Lesson%2010/44834569_2324979317529950_7314949562790051840_n%20(1).jpg)
 
 
+# Connecting Arduino to Android and Temperature sensor
+The last part of the ICP was to get the android application to work connect and communicate with the arduino and a temperature sensor that was connected to it. The communication resulted in a notification sent in the application if the temperature read was larger than 80.  
+![](https://github.com/saally61/CS490/blob/master/Lesson%2010/android.png)
+
