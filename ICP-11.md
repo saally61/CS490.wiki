@@ -6,19 +6,19 @@ This week’s ICP was to connect the Arduino to the Raspberry Pi Wirelessly. The
 4. Send image from Arduino to raspberry and then to twitter. 
 
 ### Connect Arduino to Raspberry using Wireless module.
-Most of the class time was spent trying to connect the arduino to the wifi module. We have worked with the wifi module in our previous ICP lectures, and it is usually the most challenging part since we always struggle to get it to connect for some reason. We first wired the Wifi module 
-Once successfully wired, we used the source code from ICP2 ad built on it to connect to the Raspberry Pi. 
+Most of the class time was spent trying to connect the arduino to the wifi module. We have worked with the wifi module in our previous ICP lectures, and it is usually the most challenging part since we always struggle to get it to connect for some reason. 
+Once successfully wired, we used the source code from ICP Lesson 2 ad built on it to connect to the Raspberry Pi. 
 
 ### Problem encountered.
-We encountered a problem with the raspberry pi where it did not work at first due to  …
-Previously, we had encountered problems wiring the wifi module, due to misinterpreting the circuit diagram. We experienced problems getting the wifi module to connect. We replaced our old wifi module and this 
+We encountered a problem with the raspberry pi where it did not work at first due to our code not being able to find it. Whenever we ran the code it would just search and search and never find it and connect to it.
+Previously, we had encountered problems wiring the wifi module, due to misinterpreting the circuit diagram. We experienced problems getting the wifi module to connect, so our first approach was to check that it was connected properly, based on the circuit diagram given from Module 1 Lesson 2 (Heart pulse module). After verifying that it was correct we looked at the code. The code used was the given code from the Heart pulse module, and we edited out the part the dealt with the pulse monitor and only left in the parts dealing with the wifi module. We also attempted to pull in code from one of our Lab assignments where we also used the wifi module. In addition to that we suspected that it could be the wifi module itself that does not work so we borrowed another one and also connected that one, getting the same results.
 
 ### Two way communication
 Part of the requirement for this ICP was to ensure that there was two way communication between the Arduino and the Raspberry. 
 
 
 ### Send text from Arduino to Raspberry.
-The next step was to use the communication connection established above to send a text from arduino to raspberry pi. This text was then to be posted to twitter. H
+The next step was to use the communication connection established above to send a text from arduino to raspberry pi. This text was then to be posted to twitter. 
 
 ### Send image from Arduino to Raspberry 
 The final step on this ICP was to send an image from Arduino to Raspberry Pi. Our approach to do this was...
