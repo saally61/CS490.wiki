@@ -15,16 +15,20 @@ Previously, we had encountered problems wiring the wifi module, due to misinterp
 ![](https://github.com/saally61/CS490/blob/master/Lesson%2011/wifi%20diagram.PNG)
 After verifying that it was correct we looked at the code. The code used was the given code from the Heart pulse module, and we edited out the part the dealt with the pulse monitor and only left in the parts dealing with the wifi module. We also attempted to pull in code from one of our Lab assignments where we also used the wifi module. In addition to that we suspected that it could be the wifi module itself that does not work so we borrowed another one and also connected that one, getting the same results.
 
+Problem was solved Saturday by moving some of the cables back a bit as shown in the picture. Which allowed the wifi module to work. (pic)
+
 ### Two way communication
 Part of the requirement for this ICP was to ensure that there was two way communication between the Arduino and the Raspberry. 
 
+Connected arduino wifi to phones hotspot and the raspberry pi which allowed them to communicate through wifi. At first we tried to connect them through a RESTful service using the code given with a GET method. but after hours of no success we decided to try a diffrent approach. We used the TCP in the node red which allowed us to send messages to the raspberry pi better. 
 
 ### Send text from Arduino to Raspberry.
 The next step was to use the communication connection established above to send a text from arduino to raspberry pi. This text was then to be posted to twitter. 
 
+After the TCP connection was made the arduino sent a message every couple seconds saying "Hello from arduino".
+
 ### Send image from Arduino to Raspberry 
 The final step on this ICP was to send an image from Arduino to Raspberry Pi. Our approach to do this was...
-
 
 
 
