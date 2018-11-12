@@ -10,7 +10,7 @@ For this Lab assignment we had to create a Smart IOT Home Environment System, to
 6. The app will display a 2 hour graph to show the data from the Temperature/Humidity sensor 
 7. The app should notify user when data transmission has been turned off. 
 
-# iii. Approaches, Methods, an Workflow
+# iii. Approaches & Workflow
 * Connect all necessary sensors (temperature/humidity sensor) to Arduino 
 * Connect wifi module to Arduino and make sure it is connecting. We have had several problems with the wifi module in the past so this was an important step from the beginning to ensure that it was working before moving forward.
 * Start developing the Android application using MIT app inventor (Text box to show current data, button to turn on/off transmission, display graph)
@@ -26,5 +26,5 @@ For this Lab assignment we had to create a Smart IOT Home Environment System, to
 
 ![](https://github.com/saally61/CS490/blob/master/Lab%203/image.png)
 # Challenges 
-
+* Getting Wifi module to work, resolved during ICP
 # Conclusion
