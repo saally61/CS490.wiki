@@ -19,3 +19,4 @@ In the end after making those fixes we were able to get the requests module to w
 ![](https://github.com/saally61/CS490/blob/master/Lesson%2012/image.png)
 
 # [Source Code ](https://github.com/saally61/CS490/blob/master/Lesson%2012/Source%20Code)
+[YouTube Video](https://www.youtube.com/watch?v=C52HcteeN6M)
