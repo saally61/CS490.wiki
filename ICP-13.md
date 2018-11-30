@@ -26,6 +26,7 @@ Once we were done with the conversation above with NAO, at the end after providi
 
 3. Try to make the scenario seem close to real world
 This scenario best represents our understanding of what a robot doorman would do.
+[Source Code](https://github.com/saally61/CS490/tree/master/ICP%2013)
 [Youtube Link](https://www.youtube.com/watch?v=G9yPz-VOsp0&feature=youtu.be)
 ![](https://github.com/saally61/CS490/blob/master/ICP%2013/47381797_1777698165691649_8552647305138798592_n.png)
 # Challenges/Progress
