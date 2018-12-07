@@ -31,4 +31,7 @@ Motion and Face detection:
 2. The program creates a server that displays the camera images on a web page.
 
 The Web Page
+![](https://raw.githubusercontent.com/saally61/CS490/master/Final%20Project/image.png)
 
+Web Page live video
+![](https://raw.githubusercontent.com/saally61/CS490/master/Final%20Project/live%20video.PNG)
